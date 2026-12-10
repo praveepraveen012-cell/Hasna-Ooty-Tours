@@ -128,13 +128,13 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to="/terms-and-conditions" className="hover:text-accent transition-colors flex items-center space-x-1.5">
+                <Link to="/terms-and-conditions/" className="hover:text-accent transition-colors flex items-center space-x-1.5">
                   <ChevronRight className="w-3.5 h-3.5 text-accent" />
                   <span>Terms &amp; Conditions</span>
                 </Link>
               </li>
               <li>
-                <Link to="/privacy-policy" className="hover:text-accent transition-colors flex items-center space-x-1.5">
+                <Link to="/privacy-policy/" className="hover:text-accent transition-colors flex items-center space-x-1.5">
                   <ChevronRight className="w-3.5 h-3.5 text-accent" />
                   <span>Privacy Policy</span>
                 </Link>
@@ -191,17 +191,17 @@ export default function Footer() {
         </div>
 
         {/* Bottom copyright line, legal links, and Powered By */}
-        <div className="pt-6 border-t border-forest-800 flex flex-col lg:flex-row items-center justify-between gap-3">
-          <p className="text-sm sm:text-base font-semibold text-forest-100">
+        <div className="pt-6 border-t border-forest-800 flex flex-col lg:flex-row items-center justify-between gap-3 md:pr-24 lg:pr-32 xl:pr-36">
+          <p className="text-sm sm:text-base font-semibold text-forest-100 text-center lg:text-left">
             © 2026 Hasna Ooty Tours. All Rights Reserved.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-forest-400 text-[11px]">
-            <Link to="/terms-and-conditions" className="hover:text-accent transition-colors">
+            <Link to="/terms-and-conditions/" className="hover:text-accent transition-colors">
               Terms &amp; Conditions
             </Link>
             <span>•</span>
-            <Link to="/privacy-policy" className="hover:text-accent transition-colors">
+            <Link to="/privacy-policy/" className="hover:text-accent transition-colors">
               Privacy Policy
             </Link>
             <span className="hidden sm:inline">•</span>
