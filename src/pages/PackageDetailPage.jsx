@@ -87,7 +87,7 @@ export default function PackageDetailPage() {
 
   return (
     <div className="bg-surface-light min-h-screen py-8 sm:py-12">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Breadcrumb & Back button */}
         <div className="flex items-center justify-between mb-6">
           <button

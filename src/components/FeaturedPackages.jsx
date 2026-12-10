@@ -15,7 +15,7 @@ export default function FeaturedPackages({ onEnquire }) {
 
   return (
     <section className="py-16 sm:py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section title */}
         <div className="text-center max-w-3xl mx-auto mb-10">
           <div className="inline-flex items-center space-x-1.5 text-accent font-bold text-xs uppercase tracking-wider mb-2">

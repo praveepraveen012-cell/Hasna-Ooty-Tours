@@ -5,7 +5,7 @@ import { TESTIMONIALS } from '../data/faqsData';
 export default function TestimonialsSection() {
   return (
     <section className="py-16 sm:py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <span className="text-xs font-bold text-nature uppercase tracking-wider block mb-2">
             Real Traveler Feedback

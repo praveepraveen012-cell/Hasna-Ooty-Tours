@@ -5,7 +5,7 @@ import { OOTY_ATTRACTIONS } from '../data/attractionsData';
 export default function ExploreAttractions() {
   return (
     <section className="py-16 sm:py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-12">
           <div className="inline-flex items-center space-x-1.5 text-nature font-bold text-xs uppercase tracking-wider mb-2">
             <Compass className="w-4 h-4 text-accent" />

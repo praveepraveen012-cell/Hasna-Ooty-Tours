@@ -7,7 +7,7 @@ export default function ExperiencesSection() {
     <section className="py-16 sm:py-20 bg-forest-900 text-white relative overflow-hidden">
       <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#2E765B_1px,transparent_1px)] [background-size:16px_16px]" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-12">
           <div className="inline-flex items-center space-x-1.5 text-accent font-bold text-xs uppercase tracking-wider mb-2">
             <Sparkles className="w-4 h-4 text-accent" />

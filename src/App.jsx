@@ -11,6 +11,8 @@ import TourPackagesPage from './pages/TourPackagesPage';
 import PackageDetailPage from './pages/PackageDetailPage';
 import TourTypesPage from './pages/TourTypesPage';
 import ContactPage from './pages/ContactPage';
+import TermsPage from './pages/TermsPage';
+import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
 import NotFoundPage from './pages/NotFoundPage';
 
 // Scroll to top on route change
@@ -40,6 +42,8 @@ export default function App() {
           <Route path="/tour-packages/:slug" element={<PackageDetailPage />} />
           <Route path="/tour-types" element={<TourTypesPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="/terms-and-conditions" element={<TermsPage />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </main>

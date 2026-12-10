@@ -11,8 +11,8 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-forest-900 text-slate-300 pt-16 pb-24 md:pb-12 border-t border-forest-800">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <footer className="bg-forest-900 text-slate-300 pt-14 pb-24 md:pb-10 border-t border-forest-800">
+      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Top Feature Badges Bar */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6 pb-12 border-b border-forest-800">
           <div className="flex items-center space-x-3.5">
@@ -127,6 +127,18 @@ export default function Footer() {
                   <span>Contact Us</span>
                 </Link>
               </li>
+              <li>
+                <Link to="/terms-and-conditions" className="hover:text-accent transition-colors flex items-center space-x-1.5">
+                  <ChevronRight className="w-3.5 h-3.5 text-accent" />
+                  <span>Terms &amp; Conditions</span>
+                </Link>
+              </li>
+              <li>
+                <Link to="/privacy-policy" className="hover:text-accent transition-colors flex items-center space-x-1.5">
+                  <ChevronRight className="w-3.5 h-3.5 text-accent" />
+                  <span>Privacy Policy</span>
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -178,19 +190,27 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom copyright line and Powered By */}
-        <div className="pt-8 border-t border-forest-800 flex flex-col md:flex-row items-center justify-between text-xs text-forest-400 gap-4">
-          <p className="text-forest-300">© 2026 Hasna Ooty Tours. All Rights Reserved.</p>
-          
-          <div className="flex items-center space-x-4 sm:space-x-6 text-forest-400 text-[11px] sm:text-xs">
-            <span>Direct WhatsApp Booking</span>
+        {/* Bottom copyright line, legal links, and Powered By */}
+        <div className="pt-6 border-t border-forest-800 flex flex-col lg:flex-row items-center justify-between gap-3">
+          <p className="text-sm sm:text-base font-semibold text-forest-100">
+            © 2026 Hasna Ooty Tours. All Rights Reserved.
+          </p>
+
+          <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-forest-400 text-[11px]">
+            <Link to="/terms-and-conditions" className="hover:text-accent transition-colors">
+              Terms &amp; Conditions
+            </Link>
             <span>•</span>
-            <span>Local Nilgiri Experts</span>
-            <span>•</span>
-            <span>No Hidden Charges</span>
+            <Link to="/privacy-policy" className="hover:text-accent transition-colors">
+              Privacy Policy
+            </Link>
+            <span className="hidden sm:inline">•</span>
+            <span className="hidden sm:inline">Direct WhatsApp Booking</span>
+            <span className="hidden sm:inline">•</span>
+            <span className="hidden sm:inline">No Hidden Charges</span>
           </div>
 
-          <div className="flex items-center space-x-1.5 text-xs text-forest-300">
+          <div className="flex items-center space-x-1.5 text-sm sm:text-base font-semibold text-forest-100">
             <span>Powered by</span>
             <a
               href="https://grexotix.com/"

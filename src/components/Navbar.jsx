@@ -30,8 +30,8 @@ export default function Navbar() {
   return (
     <>
       {/* Top micro bar for phone & location */}
-      <div className="bg-forest-900 text-xs text-forest-200 py-1.5 px-4 hidden md:block border-b border-forest-800">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+      <div className="bg-forest-900 text-xs text-forest-200 py-1.5 hidden md:block border-b border-forest-800">
+        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           <div className="flex items-center space-x-6">
             <span className="flex items-center space-x-1.5 text-forest-100">
               <MapPin className="w-3.5 h-3.5 text-accent" />
@@ -62,7 +62,7 @@ export default function Navbar() {
             : 'bg-white py-3.5 shadow-sm'
         }`}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-3 group">
             <img

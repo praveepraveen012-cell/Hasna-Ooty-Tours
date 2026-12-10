@@ -33,7 +33,7 @@ export default function HeroSection({ onSearch }) {
         <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/45 to-black/75" />
       </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
         {/* Top pill badge */}
         <div className="inline-flex items-center space-x-2 bg-black/50 backdrop-blur-md border border-white/20 text-emerald-300 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium mb-6 shadow-md">
           <span className="w-2 h-2 rounded-full bg-emerald-400" />
@@ -102,7 +102,7 @@ export default function HeroSection({ onSearch }) {
         </div>
 
         {/* Search Panel */}
-        <div className="mt-10 sm:mt-12 max-w-5xl mx-auto">
+        <div className="mt-10 sm:mt-12 max-w-6xl mx-auto">
           <SearchPanel onSearch={onSearch} />
         </div>
       </div>

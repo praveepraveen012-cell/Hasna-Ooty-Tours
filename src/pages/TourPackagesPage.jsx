@@ -126,7 +126,7 @@ export default function TourPackagesPage() {
 
   return (
     <div className="bg-surface-light min-h-screen py-8 sm:py-12">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Page Header */}
         <div className="mb-8">
           <div className="flex items-center space-x-2 text-xs font-bold text-nature uppercase tracking-wider mb-2">
